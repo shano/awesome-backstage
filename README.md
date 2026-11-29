@@ -62,6 +62,7 @@ A collection of awesome Backstage plugins to enhance your platform's capabilitie
 - [Wiz Security](https://github.com/wiz-sec-public/backstage-plugin-wiz) - Display Wiz cloud risk scores alongside scorecards to prioritize remediation.
 - [Firefly](https://www.firefly.ai/blog/introducing-fireflys-backstage-plugin-cloud-visibility-meets-developer-portals) - Bring cloud asset visibility, IaC coverage, and drift detection into the catalog.
 - [DevLake DORA](https://roadie.io/backstage-weekly/128-backstagecon-recordings-devlake-plugin-new-releases/) - Community backend module surfacing DORA metrics from Apache DevLake.
+- [NodeRings](https://github.com/noderings/backstage-plugins) - Show NodeRings virtual machines on entity pages, power them with permission checks, and create servers and DNS records from Software Templates.
 
 ## Tutorials and Guides
 
