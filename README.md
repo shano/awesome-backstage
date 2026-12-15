@@ -43,14 +43,13 @@ A collection of awesome Backstage plugins to enhance your platform's capabilitie
 - [Prometheus](https://roadie.io/backstage/plugins/prometheus/) - Monitor application performance using Prometheus.
 - [Qeta](https://github.com/drodil/backstage-plugin-qeta) - Stack Overflow-inspired Q&A and knowledge sharing plugin for questions, answers, articles, collections, and AI-assisted collaboration.
 - [Bazaar](https://github.com/backstage/community-plugins/tree/main/workspaces/bazaar/plugins/bazaar) - Discover and collaborate on internal projects within your organization.
-- [backstage-aws-cloudformation-plugin](https://github.com/purple-technology/backstage-aws-cloudformation-plugin) - Manage AWS CloudFormation stacks.
 - [aws-lambda](https://roadie.io/backstage/plugins/aws-lambda/) - Manage and monitor your AWS Lambda functions.
 - [AiKA](https://backstage.spotify.com/discover/blog/aika-data-plugins-coming-to-portal/) - AI-powered assistant for context-aware answers from your internal docs and APIs.
 - [RAG AI Plugin](https://www.opslevel.com/resources/top-10-backstage-plugins-for-2025) - Adds retrieval-augmented generation using LLMs for your internal knowledge.
 - [Announcements Plugin](https://www.npmjs.com/package/@backstage-community/plugin-announcements) - Create and manage internal announcements directly in Backstage.
 - [Git Release Manager](https://backstage.spotify.com/partners/spotify/plugin/git-release-manager/) - Automate GitHub release workflows from within Backstage.
 - [Port Plugin](https://www.port.io/blog/top-5-backstage-plugins) - Sync data from across your stack into scorecards and dashboards.
-- [Env0 Plugin](https://www.env0.com/blog/new-backstage-plugin-manage-and-deploy-iac-from-your-internal-developer-portal) - Manage Infrastructure as Code (IaC) workflows and self-service provisioning.
+- [env zero Plugin](https://www.envzero.com/blog/new-backstage-plugin-manage-and-deploy-iac-from-your-internal-developer-portal) - Manage Infrastructure as Code (IaC) workflows and self-service provisioning.
 - [Tech Insights Scorecards](https://roadie.io/backstage/plugins/tech-insights/) - Automate service maturity scorecards with centralized checks across your catalog.
 - [Toolbox](https://github.com/drodil/backstage-plugin-toolbox) - Add a toolbox page with built-in and custom developer utilities directly inside Backstage.
 - [Scaffolder Yeoman Module](https://www.npmjs.com/package/@backstage/plugin-scaffolder-backend-module-yeoman) - Extend golden paths with Yeoman blueprints and new template actions like GitHub Issues or Terraform Cloud.
@@ -78,7 +77,7 @@ A collection of awesome Backstage plugins to enhance your platform's capabilitie
 
 - [Portal](https://backstage.spotify.com/docs/portal/) - A no-code IDP based on Backstage and maintained by Spotify.
 - [Backstage CLI](https://backstage.io/docs/local-dev/cli-overview)
-- [Upgrade Helper](https://backstage.github.io/upgrade-helper/?to=1.54.0) - Compare versions and plan dependency updates for Backstage upgrades.
+- [Upgrade Helper](https://backstage.github.io/upgrade-helper/?to=1.57.0) - Compare versions and plan dependency updates for Backstage upgrades.
 - [Docker](https://github.com/backstage/backstage/blob/master/contrib/docker/) - Run Backstage in Docker containers.
 - [Kubernetes](https://github.com/backstage/backstage/blob/master/contrib/kubernetes/) - Deploy Backstage on Kubernetes.
 - [Backstage Helm Chart](https://github.com/backstage/charts) - Helm chart for deploying Backstage on Kubernetes.
@@ -115,7 +114,7 @@ A collection of awesome Backstage plugins to enhance your platform's capabilitie
 - [Backstage TechDocs: Turning Documentation from Obligation to Culture](https://drodil.medium.com/backstage-techdocs-turning-documentation-from-obligation-to-culture-38464c53c266) - Making TechDocs a maintained and trusted part of the developer experience.
 - [Avoiding Pitfalls with Backstage Catalog](https://drodil.medium.com/avoiding-pitfalls-with-backstage-catalog-209118cebaf2) - Common catalog modeling mistakes and how to avoid them.
 - [Backstage Does Not Need More Plugins, It Needs Better Gardens](https://drodil.medium.com/backstage-does-not-need-more-plugins-it-needs-better-gardens-3f9dfdc0d131) - Why a few well-maintained integrations beat a large plugin count.
-- [Backstage v1.54.0 Release Notes](https://backstage.io/docs/releases/v1.54.0/) - Latest stable minor release with platform updates and bug fixes ([v1.54.6](https://github.com/backstage/backstage/releases/tag/v1.54.6) latest patch).
+- [Backstage v1.57.0 Release Notes](https://backstage.io/docs/releases/v1.57.0/) - Latest stable minor release with platform updates and bug fixes ([v1.57.4](https://github.com/backstage/backstage/releases/tag/v1.57.4) latest patch).
 - [Backstage Security Audit 2024](https://backstage.io/blog/2024/12/17/backstage-security-audit-2024/) - Independent security audit results, findings, and remediation summary.
 - [CVE-2024-26150 Security Notice](https://backstage.io/blog/2024/02/28/security-notice/) - Scaffolder path traversal fix and recommended upgrades.
 - [Actions Registry + MCP Integration (v1.40.0)](https://backstage.io/docs/releases/v1.40.0) - Actions Registry services and MCP server integration notes.
@@ -127,7 +126,7 @@ A collection of awesome Backstage plugins to enhance your platform's capabilitie
 - [Lighthouse](https://github.com/GoogleChrome/lighthouse-ci) - Automate running Lighthouse for every commit and viewing the changes over time.
 - [Roadie](https://roadie.io/) - Managed Backstage service for enterprises.
 - [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes management portal complementary to Backstage; provides cluster health, GitOps, RBAC management and AI-assisted operations for platform engineering teams.
-- [OpenChoreo](https://openchoreo.dev/) - CNCF Sandbox open-source internal developer platform for Kubernetes with a Backstage-powered developer portal, CI/CD, GitOps, and observability built in.
+- [OpenRiti](https://openriti.dev/) - CNCF Sandbox open-source internal developer platform for Kubernetes (formerly OpenChoreo) with a Backstage-powered developer portal, CI/CD, GitOps, and observability built in.
 
 ## Contributing
 
